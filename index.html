@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Architecture & Semantic HTML5.</title>
+</head>
+<body>
+  <header>
+    <h1></h1>
+    <nav>
+      <a href="#architechture">Architecture</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="#form-section">Form Validation</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="architecture">
+      <h2>Architecture</h2>
+      <article>
+        <h3>Client-Server Model</h3>
+        <p>
+          The client-server model is a network architecture where a client requests services or resources from a server. The client can be a web browser or application, while the server processes the request and provides the needed data or service.
+        </p>
+      </article>
+
+      <article>
+        <h3>DNS (Domain Name System)</h3>
+        <p>
+          The Domain Name System (DNS) translates human-readable domain names into IP addresses. This allows users to access websites using names such as example.com instead of remembering numerical IP addresses.
+        </p>
+      </article>
+
+      <article>
+        <h3>HTTP vs HTTPS</h3>
+        <p>
+          HTTP is a protocol used to transfer data between a client and a server, while HTTPS is the secure version of HTTP. HTTPS uses encryption to protect data exchanged between the user and the website.
+        </p>
+      </article>
+    </section>
+    <hr>
+    <section id="multimedia">
+      <h2>Multimedia</h2>
+      <p>This is an Audio</p>
+      <audio controls>
+        <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+      </audio>
+      <p>This is a video</p>
+      <video controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video element.
+      </video>
+    </section>
+    <hr>
+    <section id="form-section">
+      <h2>Form</h2>
+      <form action="">
+        <label for="name">Full Name</label><br>
+        <input type="text" name="name" id="name" placeholder="Jomar Naval" required><br>
+        <label for="email">Email</label><br>
+        <input type="email" name="email" id="email" placeholder="jomarnaval@example.com" required><br>
+        <label for="protocol">What is the unsecured protocol?</label><br>
+        <select name="protocol" id="protocol" required>
+          <option value="">Select an option</option>
+          <option value="http">HTTP</option>
+          <option value="https">HTTPS</option>
+          <option value="ftp">FTP</option>
+        </select><br>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
