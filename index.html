@@ -3,13 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
   <title>Web Architecture & Semantic HTML5.</title>
+
+  <style>
+    #architecture article {
+      background-color: #eef6fc;
+      border-left: 3px solid #087aca;
+      padding: 10px;
+      margin-bottom: 5px;
+    }
+
+    #multimedia {
+      border-top: 1px solid #ddd;
+    }
+
+    #form-section {
+      border-top: 1px solid #ddd;
+    }
+
+    #multimedia video {
+      width: 250px;
+      margin-top: 5px;
+    }
+
+    #form-section form {
+      padding-top: 5px;
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1></h1>
+    <h1 style="font-size: 22px;">Web Architecture & Semantic HTML5.</h1>
     <nav>
-      <a href="#architechture">Architecture</a>
+      <a href="#architechture";">Architecture</a>
       <a href="#multimedia">Multimedia</a>
       <a href="#form-section">Form Validation</a>
     </nav>
@@ -17,7 +44,7 @@
 
   <main>
     <section id="architecture">
-      <h2>Architecture</h2>
+      <h2>1. Architecture</h2>
       <article>
         <h3>Client-Server Model</h3>
         <p>
@@ -39,36 +66,37 @@
         </p>
       </article>
     </section>
+
     <hr>
     <section id="multimedia">
-      <h2>Multimedia</h2>
-      <p>This is an Audio</p>
-      <audio controls>
+      <h2>2. Multimedia</h2>
+      <p">This is an Audio</p>
+      <audio controls">
         <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
         Your browser does not support the audio element.
       </audio>
       <p>This is a video</p>
-      <video controls>
+      <video controls style="border: 2px solid #ccc;">
         <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
         Your browser does not support the video element.
       </video>
     </section>
-    <hr>
+      <hr>
     <section id="form-section">
-      <h2>Form</h2>
+      <h2>3. Form</h2>
       <form action="">
         <label for="name">Full Name</label><br>
         <input type="text" name="name" id="name" placeholder="Jomar Naval" required><br>
         <label for="email">Email</label><br>
         <input type="email" name="email" id="email" placeholder="jomarnaval@example.com" required><br>
         <label for="protocol">What is the unsecured protocol?</label><br>
-        <select name="protocol" id="protocol" required>
+        <select name="protocol" id="protocol" required><br>
           <option value="">Select an option</option>
           <option value="http">HTTP</option>
           <option value="https">HTTPS</option>
           <option value="ftp">FTP</option>
         </select><br>
-        <button type="submit">Submit</button>
+        <button type="submit" style="cursor: pointer;">Submit</button>
       </form>
     </section>
   </main>
